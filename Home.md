@@ -11,6 +11,11 @@ iPhone camera app for underwater photography and videography.
 - Power saving function - switch off the housing and the app will automatically enter battery saving mode (screen switched off)
 - Supports Kraken Universal Smartphone Housing Pro (tested with KRH05)
 
+Before a dive:
+- Turn on a focus mode, any notifications will obscure preview throughout the dive
+- Do not use aeroplane mode if you want photos and videos to save location info
+- Ensure plenty of storage space for photos and videos
+
 See full details and documentation on the GitHub project webpage <https://github.com/dariuswak/Aqua-Cam/wiki>
 
 Tested with iPhone 13 Pro and Kraken Housing KRH05.
