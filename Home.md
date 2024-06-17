@@ -14,6 +14,7 @@ iPhone camera app for underwater photography and videography.
 Before a dive:
 - Turn on a focus mode, any notifications will obscure preview throughout the dive
 - Do not use aeroplane mode if you want photos and videos to save location info
+- Take a test photo / video after placing the phone in the housing, then switch off the housing to save battery
 - Ensure plenty of storage space for photos and videos
 
 See full details and documentation on the GitHub project webpage <https://github.com/dariuswak/Aqua-Cam/wiki>
