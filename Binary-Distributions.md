@@ -21,4 +21,4 @@ This guide describes steps to distribute the app through Apple App Store, using 
 1. Change the app name to `Aqua Cam by <username>`, e.g. `Aqua Cam by dariuswak`\
    This step will create a unique app name, to be distinguishable in the App Store.
 1. Fill in the required forms and submit for review.
-1. Update this page adding description of the differences comparing to the main branch.
+1. Update this page adding description of the differences comparing to the `main` branch.
