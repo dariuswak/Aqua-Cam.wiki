@@ -1,3 +1,11 @@
+
+# Aqua Cam by [dariuswak](https://github.com/dariuswak)
+
+This is the main distribution, released from the `main` branch.
+[App Store link](https://apps.apple.com/app/id6504455793)
+
+# Distribution Guide
+
 This guide describes steps to distribute the app through Apple App Store, using Xcode Cloud build system.
 
 1. Create a branch named `release-<username>` where username is the maintainer name, e.g. `release-dariuswak`.
@@ -13,4 +21,4 @@ This guide describes steps to distribute the app through Apple App Store, using 
 1. Change the app name to `Aqua Cam by <username>`, e.g. `Aqua Cam by dariuswak`\
    This step will create a unique app name, to be distinguishable in the App Store.
 1. Fill in the required forms and submit for review.
-1. Create a wiki page describing the differences comparing to the main branch, cross-link with the wiki homepage.
+1. Update this page adding description of the differences comparing to the main branch.
