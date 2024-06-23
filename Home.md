@@ -1,4 +1,4 @@
-# Aqua Cam v1.0 - User Reference
+# Aqua Cam v1.0
 
 iPhone camera app for underwater photography and videography. \
 To be used with Kraken Universal Smartphone Housing.
@@ -43,3 +43,45 @@ Follow the below checklist / sequence to prepare the camera for a dive.
 ### Focus mode
 
 The best way is to define a new, dedicated "Diving" focus mode, and configure it to be automatically turned on when using the app.
+
+
+
+# Limitations
+
+### Kraken housing only
+
+The app works with Kraken housing only, even though [Weefine WFH05 Smart housing With Depth Sensor](https://www.weefine.com/product/193.html) is identical to the tested Kraken housing.
+It should be easy to make it work, it's mostly BLE discovery tuning and testing needed. 
+
+If you own a Weefine housing please get in touch with the maintainers - [create an issue in GitHub](../../issues). With your help we can make it work.
+
+### Tested only with iPhone 13 Pro and iPhone 11
+
+Please let the maintainers know if the app works with other iPhone models, too.
+
+Note that Xcode iPhone simulators can't be used to test the app, because simulators lack support for cameras and Bluetooth.
+
+### Wide Angle (main) camera and in-water particles
+
+Since the Wide Angle (main) camera in iPhone 13 Pro has "100% focus pixels", it tends to focus on particles floating in the water column instead of actual subject, resulting in out of focus, blurry photos and videos.
+
+Currently there's no solution to this issue, but research will continue.
+
+The workaround is to use Ultra Wide Angle camera for most shots, and use Wide Angle camera only when the subject is close by, well lit, and the water is clear.
+
+### Depth Camera
+
+The depth camera is unsupported and depth data isn't saved with photos.
+Experiments showed lidar doesn't work underwater. Depth data without lidar wasn't considered good enough quality.
+
+### Settings
+
+Settings - cameras, video formats, bitrate, photos priority - are currently ignored.
+Work in progress.
+
+Values are currently hardcoded:
+* Cameras: Wide, Ultra Wide, Tele.\
+  Depth camera excluded.
+* Video formats: all included
+* Video bitrate: x2 - the app saves large video files.
+* Photo quality priority: Off
