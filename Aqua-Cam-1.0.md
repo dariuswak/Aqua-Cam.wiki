@@ -1,4 +1,4 @@
-# Aqua Cam v1.0
+# Aqua Cam 1.0
 
 iPhone camera app for underwater photography and videography. \
 To be used with Kraken Universal Smartphone Housing.
