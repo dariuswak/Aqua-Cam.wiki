@@ -32,6 +32,7 @@ Follow the below checklist / sequence to prepare the camera for a dive.
 1. Switch off cellular and WiFi modems to save battery, but keep Bluetooth - required to connect to housing
 1. Do not use aeroplane mode if you want photos and videos to save location info
 1. Turn on a focus mode, any notifications will obscure preview throughout the dive. See Focus mode, below.
+1. Switch off "Find My" notifications which may pop-up despite focus mode.
 1. Launch the app
 1. Clean the phone screen, oily screen will affect preview visibility
 1. Place the phone in the housing
