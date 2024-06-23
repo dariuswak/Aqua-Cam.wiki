@@ -58,9 +58,9 @@ It should be easy to make it work, it's mostly BLE discovery tuning and testing 
 
 If you own a Weefine housing please get in touch with the maintainers - [create an issue in GitHub](../../issues). With your help we can make it work.
 
-### Tested only with iPhone 13 Pro and iPhone 11
+### Tested only with iPhone 13 Pro and iPhone X
 
-Please let the maintainers know if the app works with other iPhone models, too.
+Please let the maintainers know whether the app works with other iPhone models, too - [create an issue in GitHub](../../issues).
 
 Note that Xcode iPhone simulators can't be used to test the app, because simulators lack support for cameras and Bluetooth.
 
