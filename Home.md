@@ -12,6 +12,8 @@ To be used with Kraken Universal Smartphone Housing.
 * Power saving function - switch off the housing and the app will automatically enter battery saving mode (screen switched off)
 * Supports [Kraken Universal Smartphone Housing Pro (tested with KRH05)](https://krakensports.ca/product/universal-smartphone-housing-krh05-pro-depth-temp-sensor/)
 
+See [[User Reference]] for full list of features and detailed documentation.
+
 Tested with iPhone 13 Pro and [Kraken Housing KRH05](https://krakensports.ca/product/universal-smartphone-housing-krh05-pro-depth-temp-sensor/).
 
 WARNING: iPhone requires a housing for underwater use.\
