@@ -21,7 +21,8 @@ WARNING: This app requires Kraken Universal Smartphone Housing for underwater us
 
 This is free software. Binary distributions are made available by maintainers, refer to [[Binary Distributions]].
 
-
+Look at what video footage the maintainer took with this app on iPhone 13 Pro and Kraken housing: <https://www.youtube.com/@dariuswak>.\
+Videos marked as HDR, which is almost all from May 2022. Remember to watch on HDR-capable display for Dolby Vision experience.
 
 # Before a dive
 
@@ -86,5 +87,5 @@ Values are currently hardcoded:
 * Cameras: Wide, Ultra Wide, Tele.\
   Depth camera excluded.
 * Video formats: all included
-* Video bitrate: x2 - the app saves large video files.
+* Video bitrate: x2 - double the nominal - note the app saves large video files.
 * Photo quality priority: Off
