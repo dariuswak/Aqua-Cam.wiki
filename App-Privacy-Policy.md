@@ -9,7 +9,7 @@ All other permissions are optional and the app will work without it, with specif
 - Add Photos - the app will become unusable - photo/video can't be saved. \
   Prompt: "Required to save photos and videos"
 - Bluetooth - unusable - can't pair with housing. \
-  Prompt: "Required to integrate with camera housing"
+  Prompt: "Required to connect to camera housing"
 - Microphone - app functionality degraded - live photos and videos recorded without sound. \
   Prompt: "Optional to capture sound for photos and videos"
 - Location - degraded - photo/video saved without location information. \
