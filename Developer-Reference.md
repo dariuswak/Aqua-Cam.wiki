@@ -6,7 +6,7 @@
 
 NO DEPTH DATA on photos while recording video
 
-iPhone 13 Pro selected video formats
+iPhone 13 Pro - Selected video formats
 ```
 '420f' 1920x1080, { 1- 60 fps}, HRSI:4224x2376, fov:106.748, gdc fov:106.440, supports vis, max zoom:123.75 (upscales @2.00), AF System:2, ISO:24.0-2304.0, SS:0.000015-1.000000, supports HDR, supports wide color, supports multicam, supports high photo quality>
 'x420' 1920x1080, { 1- 60 fps}, HRSI:4224x2376, fov:106.748, gdc fov:106.440, supports vis, max zoom:123.75 (upscales @2.00), AF System:2, ISO:24.0-2304.0, SS:0.000015-1.000000,               supports wide color, supports multicam>
@@ -23,7 +23,7 @@ iPhone 13 Pro selected video formats
 ```
 `x420` is 10-bit HDR. `supports HDR` relates to photos. Video HDR seem to be tradeoff over photo quality/HDR.
 
-Recording bitrates
+iPhone 13 Pro - Recording bitrates
 ```
 resolution   fps       original   doubled
 ==========   =====     ========   =========
@@ -33,9 +33,9 @@ resolution   fps       original   doubled
 4032x3024, { 1- 30     25595440   73500000
 ```
 
-Original video bitrates
+iPhone 13 Pro - Original video bitrates
 ```
-420f 4032x3024 25595440
+420f 4032x3024 25595440    30fps
 
 x420 3840x2160 52633428
 420f 3840x2160 47848568
