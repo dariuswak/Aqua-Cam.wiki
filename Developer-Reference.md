@@ -100,8 +100,8 @@ Wide       | 48MP | ✅ | ✅
 
 ### Videos - Photos
 
-Camera | HD Video | Photo | HD 120 Video | Photo | HD 4/3 Video | Photo | UHD Video | Photo | 4K Video | Photo
---- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
-Telephoto  | HDR | 6MP | SDR | 2MP | HDR | 8MP | HDR | 8MP | SDR | 12MP HDR
-Ultra Wide | HDR | 7MP | SDR | 2MP | HDR | 8MP | HDR | 8MP | SDR | 48MP HDR
-Wide       | HDR | 6MP | HDR | 2MP | HDR | 8MP | HDR | 8MP | SDR | 48MP HDR
+Camera | HD Video | Photo | HD 120fps Video | Photo | HD 4/3 Video | Photo | UHD Video | Photo | UHD 120fps Video | Photo | 4K Video | Photo
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+Telephoto  | HDR | 6MP | SDR | 2MP | HDR | 8MP | HDR | 8MP | ❌ | ❌ | SDR | 12MP HDR
+Ultra Wide | HDR | 7MP | SDR | 2MP | HDR | 8MP | HDR | 8MP | ❌ | ❌ | SDR | 48MP HDR
+Wide       | HDR | 6MP | HDR | 2MP | HDR | 8MP | HDR | 8MP | HDR | 8MP | SDR | 48MP HDR
