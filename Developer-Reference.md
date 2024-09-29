@@ -91,11 +91,17 @@ Camera name: AVCaptureDeviceTypeBuiltInWideAngleCamera
 * Wide camera supports 120fps in UHD x420 10-bit HDR with "Medium" level of stabilisation (other cameras has "Low")
 
 ### Photos
-* T: 12MP HDR live
-* UW: 48MP HDR live
-* W: 48MP HDR love
+
+Camera | Resolution | HDR | Live Photo
+--- | --- | --- | ---
+Telephoto  | 12MP | ✅ | ✅
+Ultra Wide | 48MP | ✅ | ✅
+Wide       | 48MP | ✅ | ✅
 
 ### Videos - Photos
-* T: 4K - 12MP HDR, HD HDR - 6MP, HD 120 - 2MP, HD 4/3 HDR - 8MP, UHD HDR - 8MP
-* UW: 4K - 48MP HDR, HD HDR - 7MP, HD 120 - 2MP, HD 4/3 HDR - 8MP, UHD HDR - 8MP
-* W: 4K - 48MP HDR, HD HDR - 6MP, HD 120 HDR - 2MP, HD 4/3 HDR - 8MP, UHD HDR - 8MP
+
+Camera | HD Video | Photo | HD 120 Video | Photo | HD 4/3 Video | Photo | UHD Video | Photo | 4K Video | Photo
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+Telephoto  | HDR | 6MP | SDR | 2MP | HDR | 8MP | HDR | 8MP | SDR | 12MP HDR
+Ultra Wide | HDR | 7MP | SDR | 2MP | HDR | 8MP | HDR | 8MP | SDR | 48MP HDR
+Wide       | HDR | 6MP | HDR | 2MP | HDR | 8MP | HDR | 8MP | SDR | 48MP HDR
