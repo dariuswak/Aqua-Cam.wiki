@@ -139,7 +139,7 @@ Camera name: AVCaptureDeviceTypeBuiltInWideAngleCamera
 * Telephoto camera doesn't support 8K photo formats
 
 * Ultra Wide camera 4/3 photo formats support [Geometric Distortion Correction](https://developer.apple.com/documentation/avfoundation/avcapturedevice/3194614-geometricdistortioncorrectionsup)
-* Ultra Wide camera 4/3 HD photo format 'supports CS RoI', whatever it is
+* Ultra Wide camera 'supports CS RoI' (whatever it is) also in 4/3 HD format
 
 * Wide camera supports "Medium" level of stabilisation for HD 120fps, instead of "Low"
 * Wide camera supports 120fps for HD and UHD in x420 10-bit HDR
