@@ -11,6 +11,7 @@
 1. Cleaned up cameras and formats descriptions in settings (still unimplemented)
 1. App is designed for iPhone only - removed iPad support (as it was never intended)
 1. Minor bugfixes, code cleanups, corrections and improvements
+1. Fixed BLE reconnection glitches causing app crash
 
 # v1.0 - dariuswak
 
