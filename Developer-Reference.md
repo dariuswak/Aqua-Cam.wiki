@@ -1,6 +1,7 @@
 # TODO
 
-* (all done)
+* Investigate deferred photo delivery - currently disabled, problems with missing location in the eventual photo (proxy is fine).
+* Settings: add option to switch off capturing Live Photos
 
 # Notes
 
