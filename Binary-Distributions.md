@@ -61,4 +61,4 @@ This branch purpose is to accumulate changes from all development teams, and to 
 1. All changes from all `dev-<username>` branches should be frequently merged into `main`.
     1. Except `DEVELOPMENT_TEAM` ID in the project file - which MUST NEVER BE MERGED INTO `main`!
 1. This branch is to be merged into `release-<username>` to perform release.
-    1. Just before that, it should have incremented release version. [Example PR](../pull/8)
+    1. Just before that, it should have incremented release version. [Example PR](../pull/8).
