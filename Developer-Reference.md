@@ -25,7 +25,9 @@ This way `dev-<username>` can be frequently merged into `main` without risk of a
    As long as there's mainly single contributor, there should rarely be need to merge master to `dev-<username>`.
    Therefore this instruction is currently complicated. To be improved as needed.
     1. Check out `dev-<username>` and create an PR branch: `update-with-main` from it.
-    1. 
+    1. Fetch and merge `origin/main`.
+    1. Cherry pick project correction commit: `git cherry-pick 99e9395b`
+    1. Test the project content - should show team ID, not `""`: `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
 
 ## `main`
 
