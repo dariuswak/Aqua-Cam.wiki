@@ -23,7 +23,7 @@ This guide describes steps to distribute the app through Apple App Store, using 
     1. Choose to build an archive for App Store distribution (App Store Connect)
     1. Let it build.
     1. Create a release and tag in the repository.
-       [Link to example release](https://github.com/dariuswak/Aqua-Cam/releases/tag/v1.0-dariuswak).
+       [Link to an example release](https://github.com/dariuswak/Aqua-Cam/releases/tag/v1.0-dariuswak).
     1. Download the App Store IPA binary and upload to the release tag.
 1. Go to [App Store Connect](https://appstoreconnect.apple.com), select Apps, select Aqua Cam
 1. Go to General, App Information, Localizable Information
