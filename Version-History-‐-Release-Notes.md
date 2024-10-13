@@ -15,4 +15,4 @@
 
 # v1.0 - dariuswak
 
-1. First release
+1. First release. Requires iOS 15.4 or newer.
