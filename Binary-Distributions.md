@@ -4,6 +4,10 @@
 This is the main distribution, released from the `main` branch.
 [App Store link](https://apps.apple.com/app/id6504455793)
 
+See also
+* [Version History ‐ Release Notes](Version-History-%E2%80%90-Release-Notes)
+* [Releases](../releases)
+
 # Distribution Guide
 
 This guide describes steps to distribute the app through Apple App Store, using Xcode Cloud build system.
