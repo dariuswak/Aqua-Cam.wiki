@@ -2,6 +2,8 @@
 
 The recommended git workflow uses `dev-<username>` and `release-<username>` branches beside `main`, mainly due to `DEVELOPMENT_TEAM` ID must be different for every developer. If this workflow proves too difficult, we can improve it, e.g. by setting `DEVELOPMENT_TEAM` as an environment variable, etc.
 
+See also: [Binary Distributions#Distribution Guide](Binary-Distributions#distribution-guide)
+
 ## `release-<username>`
 
 This branch purpose is to perform releases only.
