@@ -21,13 +21,24 @@ That way all development and testing can be conveniently done from this branch (
     1. After that, this branch should be merged into `main` ignoring `DEVELOPMENT_TEAM` ID changes (i.e. `git checkout main; git merge --strategy ours dev-<username>` (one-off change).
 This way `dev-<username>` can be frequently merged into `main` without risk of accidentally setting `DEVELOPMENT_TEAM` ID in `main`.
 1. This branch should be frequently merged into `main` to share changes with others, and to support releases.
-1. Merging `master` into `dev-<username>`.
-   As long as there's mainly single contributor, there should rarely be need to merge master to `dev-<username>`.
+1. Merging `main` into `dev-<username>`.
+   As long as there's mainly single contributor, there should rarely be need to merge `main` into `dev-<username>`.
    Therefore this instruction is currently complicated. To be improved as needed.
-    1. Check out `dev-<username>` and create an PR branch: `update-with-main` from it.
-    1. Fetch and merge `origin/main`.
-    1. Cherry pick project correction commit: `git cherry-pick 99e9395b`
-    1. Test the project content - should show team ID, not `""`: `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
+    1. Merge `main` into `dev-<username>`
+        1. Check out `dev-<username>`, pull and create a PR branch: `update-with-main` from it.
+        1. Merge `origin/main` using `ours` strategy on the last "Merge branch 'dev-\<username>' ignoring changes" commit, e.g.:\
+           `git merge --strategy ours 18b008c3`, append "ignoring changes" to the commit message.
+        1. Merge `origin/main` (the remaining)
+        1. Test the project content - should show team ID, not `""`: `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
+        1. Push, create PR, merge into `dev-<username>`.
+    1. Merge `dev-<username>` back into `main`, preparing it for further development merges
+        1. Check out `main`, pull and create a PR branch: `update-with-dev-<username>` from it.
+        1. Merge `origin/dev-<username>` using `ours` strategy on the last "Merge commit '...' into update-with-main ignoring changes" commit, e.g.:\
+           `git merge --strategy ours d1a5c33`, append "ignoring changes" to the commit message.
+        1. Merge `origin/dev-<username>` (the remaining)
+        1. Test the project content - should show empty team ID `""`: `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
+        1. Push, create PR - SHOULD SHOW NO CHANGES - merge into `main`.
+
 
 ## `main`
 
