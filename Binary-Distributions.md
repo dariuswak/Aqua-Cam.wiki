@@ -32,4 +32,4 @@ This guide describes steps to distribute the app through Apple App Store, using 
 1. Fill in the required forms and submit for review.
 1. Update this page adding description of the differences comparing to the `main` branch.
 
-See also: [Developer Reference#Working With Branches](Developer-Reference#working-with-branches)
+See also: [Developer Reference#Working with branches](Developer-Reference#working-with-branches)
