@@ -19,6 +19,8 @@ This branch purpose is to perform releases only.
     1. Push, create PR, merge into `release-<username>`.
 1. Beside that, this branch should never get any changes.
 
+See also: [Binary Distributions#Distribution Guide](Binary-Distributions#distribution-guide)
+
 ## `dev-<username>`
 
 This branch purpose is to perform all development.
