@@ -10,6 +10,13 @@ This branch purpose is to perform releases only.
 
 1. This branch should have set `DEVELOPMENT_TEAM` ID just after it has been created (one-off change).
 1. To release, `main` branch should be merged into this branch, which will automatically trigger release process in Xcode Cloud.
+    1. Check out `release-<username>`, pull and create a PR branch: `release-<version>-<username>` from it.
+    1. Merge `origin/main`
+    1. Re-apply team ID changes:
+       `git cherry-pick 6ab6cb2` [Example commit](../commit/6ab6cb2)
+    1. Test the project content - should show team ID, not `""`:\
+       `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
+    1. Push, create PR, merge into `release-<username>`.
 1. Beside that, this branch should never get any changes.
 
 ## `dev-<username>`
