@@ -2,7 +2,8 @@
 # Aqua Cam by [dariuswak](https://github.com/dariuswak)
 
 This is the main distribution, released from the `main` branch.
-[App Store link](https://apps.apple.com/app/id6504455793)
+- [App Store link](https://apps.apple.com/app/id6504455793)
+- IPA binary: [Releases](../releases)
 
 See also
 * [Version History ‐ Release Notes](Version-History-%E2%80%90-Release-Notes)
@@ -26,3 +27,4 @@ This guide describes steps to distribute the app through Apple App Store, using 
    This step will create a unique app name, to be distinguishable in the App Store.
 1. Fill in the required forms and submit for review.
 1. Update this page adding description of the differences comparing to the `main` branch.
+1. Download the App Store IPA binary and upload to the release tag.
