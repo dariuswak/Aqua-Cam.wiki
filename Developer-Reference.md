@@ -29,14 +29,16 @@ This way `dev-<username>` can be frequently merged into `main` without risk of a
         1. Merge `origin/main` using `ours` strategy on the last "Merge branch 'dev-\<username>' ignoring changes" commit, e.g.:\
            `git merge --strategy ours 18b008c3`, append "ignoring changes" to the commit message.
         1. Merge `origin/main` (the remaining)
-        1. Test the project content - should show team ID, not `""`: `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
+        1. Test the project content - should show team ID, not `""`:\
+           `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
         1. Push, create PR, merge into `dev-<username>`.
     1. Merge `dev-<username>` back into `main`, preparing it for further development merges
         1. Check out `main`, pull and create a PR branch: `update-with-dev-<username>` from it.
         1. Merge `origin/dev-<username>` using `ours` strategy on the last "Merge commit '...' into update-with-main ignoring changes" commit, e.g.:\
            `git merge --strategy ours d1a5c33`, append "ignoring changes" to the commit message.
         1. Merge `origin/dev-<username>` (the remaining)
-        1. Test the project content - should show empty team ID `""`: `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
+        1. Test the project content - should show empty team ID `""`:\
+           `grep DEVELOPMENT_TEAM "Aqua Cam.xcodeproj/project.pbxproj"`
         1. Push, create PR - SHOULD SHOW NO CHANGES - merge into `main`.
 
 
