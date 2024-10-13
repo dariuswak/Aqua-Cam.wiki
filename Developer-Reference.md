@@ -21,6 +21,11 @@ That way all development and testing can be conveniently done from this branch (
     1. After that, this branch should be merged into `main` ignoring `DEVELOPMENT_TEAM` ID changes (i.e. `git checkout main; git merge --strategy ours dev-<username>` (one-off change).
 This way `dev-<username>` can be frequently merged into `main` without risk of accidentally setting `DEVELOPMENT_TEAM` ID in `main`.
 1. This branch should be frequently merged into `main` to share changes with others, and to support releases.
+1. Merging `master` into `dev-<username>`.
+   As long as there's mainly single contributor, there should rarely be need to merge master to `dev-<username>`.
+   Therefore this instruction is currently complicated. To be improved as needed.
+    1. Check out `dev-<username>` and create an PR branch: `update-with-main` from it.
+    1. 
 
 ## `main`
 
