@@ -1,3 +1,11 @@
+# TODO
+
+* Investigate deferred photo delivery - currently disabled, problems with missing location in the eventual photo (proxy is fine).
+  * "If you normally make changes to a photo's pixel buffer like applying a filter, or if you make changes to metadata or other properties of AVCapturePhoto using AVCapturePhoto File Data Representation Customizer, these won't take effect for the finalized photo in the library once processing is complete. You'll need to do this later as adjustments to the photo using the PhotoKit APIs."\
+https://developer.apple.com/videos/play/wwdc2023/10105/?time=845
+* Settings: add option to switch off capturing Live Photos
+
+
 # Working with branches
 
 The recommended git workflow uses `dev-<username>` and `release-<username>` branches beside `main`, mainly due to `DEVELOPMENT_TEAM` ID must be different for every developer. If this workflow proves too difficult, we can improve it, e.g. by setting `DEVELOPMENT_TEAM` as an environment variable, etc.
@@ -59,12 +67,6 @@ This branch purpose is to accumulate changes from all development teams, and to 
     1. Except `DEVELOPMENT_TEAM` ID in the project file - which MUST NEVER BE MERGED INTO `main`!
 1. This branch is to be merged into `release-<username>` to perform release.
     1. Just before that, it should have incremented release version. [Example PR](../pull/8).
-
-
-# TODO
-
-* Investigate deferred photo delivery - currently disabled, problems with missing location in the eventual photo (proxy is fine).
-* Settings: add option to switch off capturing Live Photos
 
 
 # Notes
