@@ -1,10 +1,10 @@
-# Aqua Cam 1.0
+# Aqua Cam 1.1
 
 iPhone camera app for underwater photography and videography. \
 To be used with Kraken Universal Smartphone Housing.
 
-* Records videos in UHD Dolby Vision, 4K, slow motion
-* Takes 4K HDR photos with live photo
+* Records videos in UHD Dolby Vision up to 120fps
+* Takes up to 48MP HDR photos with live photo
 * Allows to shoot with any of the 3 back-facing cameras
 * Preview is overlayed with current shutter speed and ISO to control exposure
 * Preview is overlayed with current housing pressure to monitor vacuum seal in realtime
@@ -21,7 +21,7 @@ WARNING: This app requires Kraken Universal Smartphone Housing for underwater us
 
 This is free software. Binary distributions are made available by maintainers, refer to [[Binary Distributions]].
 
-Look at what video footage the maintainer took with this app on iPhone 13 Pro and Kraken housing: <https://www.youtube.com/@dariuswak>.\
+Look at what video footage the maintainer took with this app on iPhone 13/16 Pro and Kraken housing: <https://www.youtube.com/@dariuswak>.\
 Videos marked as HDR, which is almost all from May 2022. Remember to watch on HDR-capable display for Dolby Vision experience.
 
 # Before a dive
@@ -59,7 +59,7 @@ It should be easy to make it work, it's mostly BLE discovery tuning and testing 
 
 If you own a Weefine housing please get in touch with the maintainers - [create an issue in GitHub](../../issues). With your help we can make it work.
 
-### Tested only with iPhone 13 Pro and iPhone X
+### Tested only with iPhone 16 Pro, iPhone 13 Pro, and iPhone X
 
 Please let the maintainers know whether the app works with other iPhone models, too - [create an issue in GitHub](../../issues).
 
@@ -88,4 +88,3 @@ Values are currently hardcoded:
   Depth camera excluded.
 * Video formats: all included
 * Video bitrate: x2 - double the nominal - note the app saves large video files.
-* Photo quality priority: Off
