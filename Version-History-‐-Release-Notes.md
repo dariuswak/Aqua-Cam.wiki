@@ -13,7 +13,7 @@
 1. Minor bugfixes, code cleanups, corrections and improvements
 1. Fixed BLE reconnection glitches causing app crash
 
-**Full Changelog**: https://github.com/dariuswak/Aqua-Cam/compare/v1.0-dariuswak...v1.1-dariuswak
+**Full Changelog**: [v1.0-dariuswak...v1.1-dariuswak](../compare/v1.0-dariuswak...v1.1-dariuswak)
 
 # v1.0 - dariuswak
 
