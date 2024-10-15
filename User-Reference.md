@@ -7,9 +7,10 @@ The app connects to the housing automatically when the phone is brought close to
 
 ## Photo capturing
 
-The app captures photos in 4K / 12MP resolution 4032x3024 using Wide, Ultra Wide or Telephoto back camera.
+The app captures photos of up to 48MP resolution 8064x6048 using Wide, Ultra Wide or Telephoto back camera.
+The maximum resolution depends on iPhone model and camera used.
 
-Additionally, the app can capture photos during video recording with Mode Button acting the photo shutter, with quality/resolution depending on selected video format.
+Additionally, the app can capture photos during video recording with Mode Button acting the photo shutter, with resolution depending on selected video format.
 
 Use Menu Button to cycle between camera selection and video format selection (video format selection unused in Photo Mode), then Up/Down Button to change camera.
 
@@ -18,13 +19,14 @@ Use Menu Button to cycle between camera selection and video format selection (vi
 The app records videos using Wide, Ultra Wide or Telephoto back camera.
 
 The available video formats are:
-* `4K` - 4032x3024, 30 fps, no image stabilisation, no depth data
+* `4K` - 4032x3024, 30 fps, no image stabilisation
+* `UHD slow motion` - 3840x2160, 120 fps, HDR (Wide (main) camera only, iPhone 16 Pro only)
 * `UHD` - 3840x2160, 60 fps, HDR
 * `HD 4/3` - 1920x1440, 60 fps, HDR
 * `HD slow motion` - 1920x1080, 120 fps
 * `HD` - 1920x1080, 60 fps, HDR
 
-Photos captured during video recording by pressing Mode Button are captured with resolution as above, with quality depending on the video format.
+Photos captured during video recording by pressing Mode Button are captured with resolution depending on the video format.
 
 Use Menu Button to cycle between camera selection and video format selection, then Up/Down Button to change camera or video format, accordingly.
 
@@ -121,7 +123,7 @@ If the phone is outside of the housing, long press anywhere on the screen to bri
 
 Cycles between photo and video capture mode.
 
-While video recording in progress, captures a photo with quality/resolution depending on selected video format.
+While video recording in progress, captures a photo with resolution depending on selected video format.
 
 ### Up/Down
 
@@ -150,18 +152,18 @@ From left to right:
 
 * Housing connection status: (grey) bluetooth disabled / (blue) ready / (blue) connected
 * Capture mode: photo / video. See Buttons: Mode
-* Camera selection: W - Wide, UW - Ultra Wide, T - Tele, D - Depth (Lidar+Wide). See Settings: Cameras \
+* Camera selection: W - Wide, U - Ultra Wide, T - Tele. See Settings: Cameras \
   When circled with a border, Up/Down buttons cycle between available cameras.
 * Focus: grey - autofocus, white - focus locked. See Buttons: Focus
 * Stabilisation
-    * `(o)` [grey] - stabilisation not available
+    * `(x)` [grey] - stabilisation not available
     * `(o)` - standard stabilisation
     * `((o))` - cinematic stabilisation
 * Photo/video resolution \
   When circled with a border, Up/Down buttons cycle between the below formats:
     * `4K` - 4032x3024 \
        This is the only format available in Photo Mode. All photos are captured in this resolution.
-    * `UHD` - 3840x2160
+    * `UHD` - 3840x2160 (incl. slow motion)
     * `HD 4/3` - 1920x1440
     * `HD` - 1920x1080 (incl. slow motion)
 * Exposure - shutter speed in seconds (shorter better)
@@ -209,7 +211,7 @@ From left to right:
 
 The phone battery charge indicator is adjusted to minimum 20%, which means it shows 100% for phone battery 100% and 0% for phone battery 20%. E.g. 15% means phone battery is 32%.
 
-Note that at 20% battery charge iOS displays a low battery modal dialog that cannot be dismissed while the phone is in the case. The modal obscures the preview, however, the app is still functional. The low battery modal currently cannot be avoided.
+Note that for some iPhone models, at 20% battery charge iOS displays a low battery modal dialog that cannot be dismissed while the phone is in the case. The modal obscures the preview, however, the app is still functional. The low battery modal currently cannot be avoided.
 
 For safety reasons it is recommended to end the dive with reserve of at least 20% battery charge, e.g. in case an emergency call need to be made.
 
@@ -274,15 +276,11 @@ See Settings, below.
 
 Work in progress - settings in the Settings app are currently ignored, hardcoded values are used:
 * Cameras: Wide, Ultra Wide, Tele.
-* Depth camera excluded.
 * Video formats: all included
 * Video bitrate: x2 - the app saves large video files.
-* Photo quality priority: Off
 
 ## Cameras
 
 ## Video Formats
 
 ## Video Bitrate
-
-## Photos Quality Priority
